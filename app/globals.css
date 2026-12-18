@@ -123,7 +123,11 @@ ol {
   line-height: 0.9;
   --ow: 2.6px;
   --os: 7px 7px 0 var(--aqua);
-  transform: rotate(-3deg);
+  /* straight, and shifted left by half the shadow offset so the lettering
+     plus its aqua shadow sit on the centre line; padding cancels the
+     trailing letter-spacing after the last letter */
+  transform: translateX(-1.5px);
+  padding-left: 0.02em;
   margin: 6px 0 4px;
 }
 
